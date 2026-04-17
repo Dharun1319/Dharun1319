@@ -20,7 +20,7 @@
 </div>
 
 ###
-<a href="https://imgflip.com/i/wi1mp"><img src="https://i.imgflip.com/wi1mp.jpg" title="made at imgflip.com"/></a><div><a href="https://imgflip.com/memegenerator">from Imgflip Meme Generator</a></div>
+<a href="https://imgflip.com/i/wi1mp"><img src="https://i.imgflip.com/wi1mp.jpg" title="made at imgflip.com"/></a><div><a href="https://imgflip.com/memegenerator"></a></div>
 
 <div align="left">
   <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
